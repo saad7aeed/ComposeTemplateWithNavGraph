@@ -1,0 +1,28 @@
+package com.attock.customer.ui.screens.navigationscreen.bottomnav.bottom
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material.MaterialTheme
+import androidx.compose.material.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import com.attock.customer.data.viewmodel.MainViewModel
+import com.attock.customer.route.sidenavigationscreens.BottomScreens
+import com.attock.customer.route.sidenavigationscreens.SideNavigationScreens
+
+@Composable
+fun NearbyScreen(
+    modifier: Modifier = Modifier,
+    viewModel: MainViewModel
+) {
+    viewModel.setCurrentScreen(BottomScreens.BottomNavigationScreens.NearBy)
+    Column(
+        modifier = modifier.fillMaxSize(),
+        verticalArrangement = Arrangement.Center,
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text(text = "Near by.", style = MaterialTheme.typography.h4)
+    }
+}

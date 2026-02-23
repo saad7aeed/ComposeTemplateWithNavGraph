@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Attock Customer</string>
+    <string name="no_internet">No Internet Available</string>
+
+    <string name="username">Username</string>
+    <string name="enter_your_username">Enter your username</string>
+    <string name="enter_your_password">Enter your password</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="sign_in">Sign-in</string>
+    <string name="welcome_to">Welcome to</string>
+    <string name="website">www.apl.com.pk</string>
+    <string name="remember_me">Remember me</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="cell_number">UserID / Cell Number </string>
+
+
+    <string name="logout">Logout</string>
+    <string name="wouldyouliketologout">Would you like to logout?</string>
+    <string name="logoutok">LOGOUT</string>
+    <string name="cancel">CANCEL</string>
+
+</resources>
